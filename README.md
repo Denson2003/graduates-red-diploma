@@ -91,10 +91,10 @@ git push -u origin main
 ### 📸 Иллюстрации
 
 #### 🖼️ Скриншот 1.1 — Создание репозитория на GitHub
-![Создание репозитория](C:\projects\graduates-red-diploma\screenshots\1.1_create_repo.png)
+![Создание репозитория](screenshots\1.1_create_repo.png)
 
 #### 🖼️ Скриншот 1.2 — Пустой репозиторий, готовый к загрузке
-![Пустой репозиторий](C:\projects\graduates-red-diploma\screenshots\1.2_empty_repo.png)
+![Пустой репозиторий](screenshots\1.2_empty_repo.png)
 
 > 🎉 **Результат этапа:** Репозиторий создан и доступен по адресу  
 > 🔗 `https://github.com/Denson2003/graduates-red-diploma`
@@ -182,22 +182,22 @@ uvicorn app:app --reload --host 0.0.0.0 --port 8080
 ### 📸 Иллюстрации работы сервиса
 
 #### 🖼️ Скриншот 2.1 — Swagger UI документация
-![Swagger UI](C:\projects\graduates-red-diploma\screenshots\2.1_swagger_ui.png)
+![Swagger UI](screenshots\2.1_swagger_ui.png)
 
 #### 🖼️ Скриншот 2.2 — Запуск сервиса в командной строке
-![Запуск сервиса](C:\projects\graduates-red-diploma\screenshots\2.2_console_run.png)
+![Запуск сервиса](screenshots\2.2_console_run.png)
 
 #### 🖼️ Скриншот 2.3 — Корневой эндпоинт `/`
-![Root endpoint](C:\projects\graduates-red-diploma\screenshots\2.3_root_endpoint.png)
+![Root endpoint](screenshots\2.3_root_endpoint.png)
 
 #### 🖼️ Скриншот 2.4 — Список студентов `/students`
-![Students endpoint](C:\projects\graduates-red-diploma\screenshots\2.4_students_endpoint.png)
+![Students endpoint](screenshots\2.4_students_endpoint.png)
 
 #### 🖼️ Скриншот 2.5 — Кандидаты на красный диплом `/candidates`
-![Candidates endpoint](C:\projects\graduates-red-diploma\screenshots\2.5_candidates_endpoint.png)
+![Candidates endpoint](screenshots\2.5_candidates_endpoint.png)
 
 #### 🖼️ Скриншот 2.6 — Проверка здоровья `/health`
-![Health endpoint](C:\projects\graduates-red-diploma\screenshots\2.6_health_endpoint.png)
+![Health endpoint](screenshots\2.6_health_endpoint.png)
 
 > 🎉 **Результат этапа:** Сервис развёрнут локально, все **7 эндпоинтов** функционируют корректно. HTML-страница `/top` отображает визуально оформленную таблицу топ-5 студентов! 🎨
 
@@ -242,7 +242,7 @@ CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8080"]
 ### 📸 Иллюстрация
 
 #### 🖼️ Скриншот 3.1 — Содержимое Dockerfile
-![Dockerfile](C:\projects\graduates-red-diploma\screenshots\содержимое%20Dockerfile.png)
+![Dockerfile](screenshots\содержимое%20Dockerfile.png)
 
 ### 🔧 Команды сборки (для ПК с включённой виртуализацией)
 
