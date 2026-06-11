@@ -1,0 +1,20 @@
+apiVersion: apps/v1 
+kind: Deployment 
+metadata: 
+  name: red-diploma-deployment 
+  namespace: red-diploma 
+spec: 
+  replicas: 2 
+  selector: 
+    matchLabels: 
+      app: red-diploma 
+  template: 
+    metadata: 
+      labels: 
+        app: red-diploma 
+    spec: 
+      containers: 
+      - name: app 
+        image: denson2003/red-diploma:latest 
+        ports: 
+        - containerPort: 8000 
